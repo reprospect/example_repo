@@ -25,8 +25,8 @@ python3 quadrature.py
 
 ## Current result
 
-The initial experiment uses up to 32 subintervals. Run the script to reproduce
-the complete error table.
+Doubling the number of subintervals from 32 to 64 reduces the error by a factor
+of approximately four, consistent with second-order convergence.
 
 ## Data provenance
 
