@@ -19,7 +19,7 @@ def trapezoidal_rule(
 
 
 exact_value = 2.0
-interval_counts = (8, 16, 32)
+interval_counts = (8, 16, 32, 64)
 
 print("intervals  approximation  absolute error")
 for count in interval_counts:
