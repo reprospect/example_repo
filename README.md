@@ -26,7 +26,9 @@ python3 quadrature.py
 ## Current result
 
 With 64 subintervals, the approximation is 1.99959839 and its absolute error is
-approximately 4.02e-4.
+approximately 4.02e-4. Doubling the number of subintervals from 32 to 64 reduces
+the error by a factor of approximately four, consistent with second-order
+convergence.
 
 ## Data provenance
 
